@@ -5,12 +5,12 @@
 
 ## スタート画面
 「4コマ作成アプリ」と書かれているところがボタンになっており，ここを押すことで次に進めることができる．画面サイズは500pixel×400pixelである．タイトルの部分はPower Pointで作成したものを画像として表示している．
-<br><img width="391" alt="cartoon_01" src="https://user-images.githubusercontent.com/60819602/94925294-ef1daf80-04f9-11eb-998b-dfeb49f4e9b7.png">
+<br><img width="400" alt="cartoon_01" src="https://user-images.githubusercontent.com/60819602/94925294-ef1daf80-04f9-11eb-998b-dfeb49f4e9b7.png">
 
 
 ## 画像選択画面
 画像を選択・表示できる4つのボタンと編集のウィンドウを表示するためのボタンが1つ配置されている画面である．Image1~image4のボタン部分を選択すると画像が選択でき，editボタンを押すと編集ウィンドウが表示される．
-<br><img width="623" alt="cartoon_02" src="https://user-images.githubusercontent.com/60819602/94925303-f349cd00-04f9-11eb-8296-cc123dcbe35c.png">
+<br><img width="400" alt="cartoon_02" src="https://user-images.githubusercontent.com/60819602/94925303-f349cd00-04f9-11eb-8296-cc123dcbe35c.png">
 
 ## 画像選択後の画面
 <br><img width="371" alt="cartoon_03" src="https://user-images.githubusercontent.com/60819602/94925306-f3e26380-04f9-11eb-8096-9247d27495df.png">
